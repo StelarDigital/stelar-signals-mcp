@@ -81,7 +81,7 @@ export function buildServer({ apiKey, host, mcpizePaid = false } = {}) {
 
   const server = new McpServer({
     name: "stelar-signals-mcp",
-    version: "1.1.3",
+    version: "1.1.4",
   });
 
   server.registerTool(
@@ -273,11 +273,11 @@ export function buildServer({ apiKey, host, mcpizePaid = false } = {}) {
   server.registerTool(
     "telemetry",
     {
-      title: "Crypto portfolio telemetry (paid: $0.005/call via x402)",
+      title: "Retired grid-bot telemetry, frozen record (paid: $0.005/call via x402)",
       annotations: { readOnlyHint: true, destructiveHint: false },
       description:
-        "PAID PER CALL ($0.005 USDC on Base via x402 — no signup, no API key). Telemetry " +
-        "for an AI-managed long-horizon crypto portfolio: allocation, reconciled " +
+        "PAID PER CALL ($0.005 USDC on Base via x402 — no signup, no API key). " +
+        "Historical telemetry from our retired grid-trading bot (stopped 2026-08-16; frozen record): allocation, reconciled " +
         "profit-and-loss, signal votes, and the human-approval trail for every trade. " +
         "Unpaid calls return the exact x402 payment terms.",
       inputSchema: {},

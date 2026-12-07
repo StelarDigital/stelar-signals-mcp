@@ -2,7 +2,7 @@
 
 An MCP (Model Context Protocol) server that gives any MCP-compatible agent
 (Claude Code, Claude Desktop, Cursor, Windsurf, Codex …) live crypto market
-signals and portfolio telemetry.
+signals, plus the frozen record of our retired grid-trading bot.
 
 **Six of its tools are pay-per-call over [x402](https://x402.org) — no signup,
 no account, and no API key.** Your agent pays cents in USDC on Base from its own
@@ -32,7 +32,7 @@ The server starts and lists every tool with no environment variables set.
 |---|---|---|
 | `price` | $0.005 | Current price, 24h and 7d change, bull/bear/neutral signal |
 | `sentiment` | $0.005 | Sentiment score (-1 to +1) and label, for text or an asset |
-| `telemetry` | $0.005 | Live telemetry of an AI-managed crypto portfolio — allocation, reconciled P&L, signal votes, human-approval trail |
+| `telemetry` | $0.005 | Historical telemetry from our retired grid-trading bot (stopped 2026-08-16; frozen record) — allocation, reconciled P&L, signal votes, human-approval trail |
 | `risk` | $0.02 | Volatility / drawdown risk regime — ATR% vs its 30-day p80 baseline, labeled low/med/high |
 | `regime` | $0.03 | Market regime (chop / uptrend / downtrend / high-volatility) plus a grid-trading suitability verdict |
 | `gridparams` | $0.05 | Grid count, spacing %, price band and per-grid allocation from live 24h market structure |
