@@ -81,7 +81,7 @@ export function buildServer({ apiKey, host, mcpizePaid = false } = {}) {
 
   const server = new McpServer({
     name: "stelar-signals-mcp",
-    version: "1.1.4",
+    version: "1.1.5",
   });
 
   server.registerTool(

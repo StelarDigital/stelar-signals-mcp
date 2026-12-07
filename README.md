@@ -70,7 +70,7 @@ A hosted streamable-HTTP MCP endpoint is also live at
 
 - Signals cover the eight majors listed above, not arbitrary tokens.
 - Paid tools need a funded wallet; without one they return HTTP 402 rather than data.
-- Every response carries `generated_at`; nothing is cached longer than a minute.
+- Market data is fetched live; the regime classifier caches for up to 5 minutes; telemetry is a frozen record that no longer updates.
 
 ## About
 
